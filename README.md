@@ -41,4 +41,3 @@ lib/shaders/               GLSL, lit by one shared studio() function
 - **Colours and fonts:** `@theme` in `app/globals.css`.
 
 AURELLE is a concept. Ingredient text is visual storytelling, not treatment claims. Fonts are under the SIL OFL (see `fonts/`).
-# Aurelle-front-end
